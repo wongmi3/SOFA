@@ -1,0 +1,17 @@
+{% extends "base.html" %}
+{% block content %}
+<div class="page-head">
+  <div>
+    <h1>Analysis</h1>
+    <div class="sub">Where your edge lives — and where it leaks</div>
+  </div>
+  <div class="head-actions">
+    <div class="seg" id="type-toggle">
+      <button type="button" data-v="live" class="active">Live</button>
+      <button type="button" data-v="backtest">Backtest</button>
+    </div>
+  </div>
+</div>
+<div id="an-root"><div class="empty">Loading…</div></div>
+{% endblock %}
+{% block scripts %}<script src="/static/js/analysis.js"></script>{% endblock %}

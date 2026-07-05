@@ -1,0 +1,17 @@
+{% extends "base.html" %}
+{% block content %}
+<div class="page-head">
+  <div>
+    <h1>Knowledge</h1>
+    <div class="sub">The guru engine — lessons, AI reviews, and rule evolution</div>
+  </div>
+  <div class="head-actions" id="kn-actions"></div>
+</div>
+<div class="tabs" id="kn-tabs">
+  <button type="button" class="tab active" data-tab="lessons">Lessons</button>
+  <button type="button" class="tab" data-tab="reviews">AI Reviews</button>
+  <button type="button" class="tab" data-tab="rules">Rules</button>
+</div>
+<div id="kn-root"><div class="empty">Loading…</div></div>
+{% endblock %}
+{% block scripts %}<script src="/static/js/knowledge.js"></script>{% endblock %}

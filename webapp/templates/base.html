@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{{ title }} · SOFA</title>
+  <link rel="stylesheet" href="/static/css/app.css">
+  <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.1/dist/chart.umd.min.js"></script>
+</head>
+<body>
+<div class="app">
+  <aside class="sidebar">
+    <a class="brand" href="/">
+      <span class="brand-mark">SOFA</span>
+      <span class="brand-sub">order flow trading</span>
+    </a>
+    <nav class="nav">
+      <a href="/today" class="nav-link {{ 'active' if active == 'today' else '' }}">
+        <span class="nav-ico">☀</span> Today
+      </a>
+      <a href="/" class="nav-link {{ 'active' if active == 'dashboard' else '' }}">
+        <span class="nav-ico">◫</span> Dashboard
+      </a>
+      <a href="/journal" class="nav-link {{ 'active' if active == 'journal' else '' }}">
+        <span class="nav-ico">✎</span> Journal
+      </a>
+      <a href="/analysis" class="nav-link {{ 'active' if active == 'analysis' else '' }}">
+        <span class="nav-ico">◔</span> Analysis
+      </a>
+      <a href="/playbook" class="nav-link {{ 'active' if active == 'playbook' else '' }}">
+        <span class="nav-ico">▤</span> Playbook
+      </a>
+      <a href="/knowledge" class="nav-link {{ 'active' if active == 'knowledge' else '' }}">
+        <span class="nav-ico">✦</span> Knowledge
+      </a>
+    </nav>
+    <div class="sidebar-foot">
+      <span id="ai-pill" class="pill pill-muted" title="Claude guru engine">AI —</span>
+      <span class="foot-note">No Holy Grail.<br>Just Constant Evolution.</span>
+    </div>
+  </aside>
+
+  <main class="main">
+    {% block content %}{% endblock %}
+  </main>
+</div>
+
+<div id="toast-root"></div>
+<div id="modal-root"></div>
+
+<script src="/static/js/api.js"></script>
+{% block scripts %}{% endblock %}
+</body>
+</html>

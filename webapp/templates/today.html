@@ -1,0 +1,34 @@
+{% extends "base.html" %}
+{% block content %}
+<div class="page-head">
+  <div>
+    <h1>Today</h1>
+    <div class="sub" id="td-date">—</div>
+  </div>
+  <div class="head-actions">
+    <span class="pill pill-muted mono" id="td-clock-hkt" title="Hong Kong time">HKT —</span>
+    <span class="pill pill-muted mono" id="td-clock-et" title="US Eastern time">ET —</span>
+  </div>
+</div>
+
+<div class="two-col">
+  <div class="card" id="td-risk"><h3>Risk guardrails</h3><div class="muted">Loading…</div></div>
+  <div class="card" id="td-checklist"><h3>Session timeline</h3><div class="muted">Loading…</div></div>
+</div>
+
+<div class="card mt" id="td-plan">
+  <h3>Pre-market game plan</h3>
+  <div id="td-plan-body"><div class="muted">Loading…</div></div>
+</div>
+
+<div class="card mt" id="td-advisor">
+  <h3>Pre-trade advisor &amp; position size</h3>
+  <div id="td-advisor-body"><div class="muted">Loading…</div></div>
+</div>
+
+<div class="card mt" id="td-eod">
+  <h3>End-of-day debrief</h3>
+  <div id="td-eod-body"></div>
+</div>
+{% endblock %}
+{% block scripts %}<script src="/static/js/today.js"></script>{% endblock %}

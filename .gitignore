@@ -1,0 +1,19 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# OS
+.DS_Store
+
+# Trading data — private, large, or regenerable (back these up separately)
+data/
+logs/
+results/
+charts/
+
+# Secrets
+.env
+
+# Machine-local Claude Code settings
+.claude/settings.local.json

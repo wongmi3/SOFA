@@ -1,0 +1,14 @@
+{% extends "base.html" %}
+{% block content %}
+<div class="page-head">
+  <div>
+    <h1>Playbook</h1>
+    <div class="sub">Your documented setups — trade only what's written here</div>
+  </div>
+  <div class="head-actions">
+    <button type="button" class="btn btn-primary" id="pb-new">＋ New setup</button>
+  </div>
+</div>
+<div id="pb-root"><div class="empty">Loading…</div></div>
+{% endblock %}
+{% block scripts %}<script src="/static/js/playbook.js"></script>{% endblock %}
